@@ -1,0 +1,39 @@
+# Flutter & Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.pub-cache/
+.pub/
+
+# Android
+.gradle/
+local.properties
+key.properties
+*.jks
+*.keystore
+
+# Arduino
+*.hex
+*.bin
+*.elf
+*.o
+
+# IDE
+.vscode/
+.idea/
+
+# Android compiled application
+*.apk
+
+# Confidential files
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
